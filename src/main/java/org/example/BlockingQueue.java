@@ -20,7 +20,7 @@ public class BlockingQueue<T> {
              notifyAll();
              return item;
      }
-    public int showSizeQueue() {
+    public synchronized int showSizeQueue() {
         return queue.size();
     }
 }

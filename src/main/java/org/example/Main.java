@@ -8,7 +8,7 @@ public class Main {
             for (int i = 0; i <= 5; i++) {
                 try {
                     queue.enqueue(i);
-                    System.out.println("Произведено " + i );
+                    System.out.println("Произведено " + i + queue.showSizeQueue() );
                     Thread.sleep(200);
                 } catch (InterruptedException e) {
                     e.printStackTrace();
@@ -19,7 +19,7 @@ public class Main {
             for (int i = 0; i <= 5; i++) {
                 try {
                     int item = queue.dequeue();
-                    System.out.println("Потреблено " + item );
+                    System.out.println("Потреблено " + item + queue.showSizeQueue() );
                     Thread.sleep(300);
                 } catch (InterruptedException e) {
                     e.printStackTrace();
